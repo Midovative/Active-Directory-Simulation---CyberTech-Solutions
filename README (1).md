@@ -133,5 +133,6 @@ Created and linked using **Group Policy Management Console (gpmc.msc) **:
 
 ## Author
 
-**Omobolanle R. Awofeso**  
+**Muhydeen Olalekan Afolabi**  
 Cybersecurity Analyst  
+
